@@ -31,10 +31,11 @@ Les horaires ne sont pas stockés, l'app les calcule :
 - L'utilisateur marque une tâche démarrée ou terminée (heure réelle) : l'app garde ces tâches telles quelles et recalcule toutes les autres à partir de maintenant.
 - Si quelqu'un arrive ou part, le nombre de cuisiniers change à l'heure indiquée et le reste est recalculé.
 - Si l'heure du repas change, seuls les `anchor` bougent.
+- La pause du mercredi (`w_pause`) est placée après le rangement des pierogi par défaut. L'app doit permettre de la déplacer à n'importe quel moment.
 
 ## Estimations de départ (calcul glouton)
 
-- Mercredi, 1 cuisinier : fin vers 16h15. Avec 2 cuisiniers dès 10h30 : fin vers 14h15.
+- Mercredi, 1 cuisinier : fin vers 16h45. Avec 2 cuisiniers dès 10h30 : fin vers 14h20.
 - Jeudi : gołąbki en tâches flottantes de 9h30 à environ 12h40, puis table et plats à heure fixe.
 - Heure des plats : 20h45, à fixer.
 
