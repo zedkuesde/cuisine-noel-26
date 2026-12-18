@@ -4,7 +4,7 @@ Données du planning de cuisine du réveillon du 24/12/2026 (4 personnes), pour 
 
 ## Fichier
 
-`data/plan.json` : `meta` (dates, évènements, ressources, liens vers les recettes Notion, fenêtres de cuisiniers) et `tasks` (54 tâches).
+`data/plan.json` : `meta` (dates, évènements, ressources, liens vers les recettes Notion, fenêtres de cuisiniers) et `tasks` (55 tâches).
 
 ## Une tâche
 
@@ -20,7 +20,7 @@ Données du planning de cuisine du réveillon du 24/12/2026 (4 personnes), pour 
 
 Les horaires ne sont pas stockés, l'app les calcule :
 
-1. Ressources : 3 feux, 1 four, `mains` = nombre de cuisiniers (1 par défaut, 2 pendant une fenêtre de `meta.cook_windows`).
+1. Ressources : 3 feux, 1 « four » (c'est l'airfryer, il n'y a pas de four), `mains` = nombre de cuisiniers (1 par défaut, 2 pendant une fenêtre de `meta.cook_windows`).
 2. Une tâche `active` occupe une main. Une tâche `passive` n'occupe pas de main. Une `pause` occupe toutes les mains.
 3. Une tâche démarre quand ses dépendances sont terminées (plus `lag_min`) et que ses ressources sont libres.
 4. Ordre de démarrage : plus long chemin restant d'abord (chemin critique).
